@@ -4,7 +4,7 @@ I work with data, machine learning and AI to build practical solutions to real-w
 
 I'm an M.Tech Data Science student at Delhi Technological University, and I'm open to Data Science and AI/ML Engineering opportunities.
 
-**Contact:** saopreksha19@gmail.com · [LinkedIn](https://www.linkedin.com/in/prekshasao/) · [GitHub](https://github.com/saopreksha19-art)
+**Contact:** saopreksha19@gmail.com · [LinkedIn](https://www.linkedin.com/in/prekshasao/) · [GitHub](https://github.com/saopreksha19-art) · [Portfolio](https://portfolio.saopreksha19.workers.dev)
 
 ---
 
