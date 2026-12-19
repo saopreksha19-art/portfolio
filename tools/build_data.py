@@ -1,8 +1,4 @@
-"""Refresh js/data.js (file lists, source text, commit history) from cloned repos.
 
-1. Clone every repo listed in M into one folder, e.g. ~/repos
-2. Run:  python tools/build_data.py ~/repos
-"""
 import subprocess,os,json,sys
 R=os.path.join(os.path.abspath(os.path.expanduser(sys.argv[1])),'')
 OUT=os.path.join(os.path.dirname(os.path.abspath(__file__)),'..','js','data.js')

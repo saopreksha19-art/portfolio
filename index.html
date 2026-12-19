@@ -6,7 +6,6 @@
 </head>
 <body>
 <script>
-// Set the theme before anything is drawn: the visitor's saved choice, else the page's host, else the system setting.
 var theme;
 function applyTheme(t){theme=t;document.body.dataset.theme=t}
 function defaultTheme(){var h=document.documentElement.dataset.theme;return h==='dark'||h==='light'?h:matchMedia('(prefers-color-scheme:dark)').matches?'dark':'light'}
